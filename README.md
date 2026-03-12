@@ -16,7 +16,8 @@ Reach me at **tonnymwirigi254@gmail.com**
 
 Technologies & Tools
 - JavaScript / TypeScript
-- HTML / CSS 
+- HTML / CSS
+- React
 - Python    
 - Git & GitHub   
 - Linux
