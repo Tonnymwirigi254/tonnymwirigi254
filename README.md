@@ -5,6 +5,7 @@ Hi, I'm Tonny Mwirigi
 🚀 Building practical and impactful software solutions
 
 👨‍💻 About Me
+
 I am a software developer passionate about building reliable and scalable applications.  
 My focus is on writing clean code, solving real-world problems, and collaborating on meaningful technology projects.
 
