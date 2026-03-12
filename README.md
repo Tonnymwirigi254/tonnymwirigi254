@@ -1,16 +1,36 @@
-## Hi there 👋
+Hi, I'm Tonny Mwirigi
 
-<!--
-**Tonnymwirigi254/tonnymwirigi254** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Software Developer  
+🌍 Nairobi, Kenya  
+🚀 Building practical and impactful software solutions
 
-Here are some ideas to get you started:
+👨‍💻 About Me
+I am a software developer passionate about building reliable and scalable applications.  
+My focus is on writing clean code, solving real-world problems, and collaborating on meaningful technology projects.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Interested in Web Development, Cloud Technologies, and Open Source
+Focused on building practical software solutions
+Open to collaboration and innovative projects
+Reach me at **tonnymwirigi254@gmail.com**
+
+Technologies & Tools
+- Python  
+- JavaScript  
+- Git & GitHub  
+- HTML / CSS  
+- Linux  
+
+GitHub Stats
+
+![Tonny's GitHub stats](https://github-readme-stats.vercel.app/api?username=tonnymwirigi254&show_icons=true)
+
+Focus Areas
+- Web Application Development  
+- Open Source Contributions  
+- Scalable Software Systems  
+- Clean and Maintainable Code  
+
+Connect With Me
+
+📧 Email: tonnymwirigi254@gmail.com  
+💻 GitHub: https://github.com/tonnymwirigi254
