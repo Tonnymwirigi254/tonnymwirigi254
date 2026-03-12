@@ -14,11 +14,12 @@ Open to collaboration and innovative projects
 Reach me at **tonnymwirigi254@gmail.com**
 
 Technologies & Tools
-- Python  
-- JavaScript  
-- Git & GitHub  
-- HTML / CSS  
-- Linux  
+- JavaScript / TypeScript
+- HTML / CSS 
+- Python    
+- Git & GitHub   
+- Linux
+- Modern Web Frameworks
 
 GitHub Stats
 
